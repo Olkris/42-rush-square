@@ -6,13 +6,13 @@
 /*   By: abalea <abalea@learner.42.tech>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/09 16:11:43 by abalea            #+#    #+#             */
-/*   Updated: 2026/08/09 19:03:04 by abalea           ###   ########.fr       */
+/*   Updated: 2026/08/09 19:10:45 by yaysow           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 extern	void	ft_putchar(char c);
 
-char	checker(int x, int y, int notre_x, int notre_y)
+void	checker(int x, int y, int notre_x, int notre_y)
 {
 	if ((notre_y == 1 || notre_y == y) && (notre_x == 1 || notre_x == x))
 	{
@@ -32,7 +32,7 @@ char	checker(int x, int y, int notre_x, int notre_y)
 	}
 }
 
-char	rush(int x, int y)
+void	rush(int x, int y)
 {
 	int	notre_x;
 	int	notre_y;
