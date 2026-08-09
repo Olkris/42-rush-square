@@ -6,11 +6,11 @@
 /*   By: abalea <abalea@learner.42.tech>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/09 16:11:15 by abalea            #+#    #+#             */
-/*   Updated: 2026/08/09 16:40:06 by abalea           ###   ########.fr       */
+/*   Updated: 2026/08/09 16:53:58 by abalea           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "rush00.c"
+extern	char	rush(int x, int y);
 
 int	main(void)
 {

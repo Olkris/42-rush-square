@@ -6,11 +6,11 @@
 /*   By: abalea <abalea@learner.42.tech>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/09 16:11:43 by abalea            #+#    #+#             */
-/*   Updated: 2026/08/09 16:38:50 by abalea           ###   ########.fr       */
+/*   Updated: 2026/08/09 16:51:42 by abalea           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_putchar.c"
+extern	void	ft_putchar(char c);
 
 char	rush(int x, int y)
 {
