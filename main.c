@@ -6,7 +6,7 @@
 /*   By: abalea <abalea@learner.42.tech>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/09 16:11:15 by abalea            #+#    #+#             */
-/*   Updated: 2026/08/09 16:53:58 by abalea           ###   ########.fr       */
+/*   Updated: 2026/08/09 18:48:51 by abalea           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,6 @@ extern	char	rush(int x, int y);
 
 int	main(void)
 {
-	rush(5, 5);
+	rush(15, 20);
 	return (0);
 }
