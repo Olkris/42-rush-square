@@ -6,13 +6,13 @@
 /*   By: abalea <abalea@learner.42.tech>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/09 16:11:43 by abalea            #+#    #+#             */
-/*   Updated: 2026/08/09 16:30:40 by abalea           ###   ########.fr       */
+/*   Updated: 2026/08/09 16:34:04 by abalea           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_putchar.c"
 
-char	rush00(int x, int y)
+char	rush(int x, int y)
 {
 	ft_putchar("Test successful!");
 	return (0);
